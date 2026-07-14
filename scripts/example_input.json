@@ -1,0 +1,37 @@
+{
+  "company_name": "示例印刷包装公司",
+  "customers": [
+    {
+      "customer_name": "鼎盛食品集团",
+      "profit_contribution": {"gross_margin": 32, "score": 5},
+      "cashflow_contribution": {"payment_behavior": "从不逾期", "overdue_days_avg": 0, "score": 5},
+      "revenue_scale": {"annual_purchase": 350, "revenue_share": 17.5, "score": 5},
+      "strategic_value": {"industry_position": "行业标杆", "brand_influence": "高", "score": 5},
+      "cooperation_cost": {"communication_difficulty": "低", "complaint_frequency": "极少", "change_request_frequency": "低", "score": 5}
+    },
+    {
+      "customer_name": "优品美妆",
+      "profit_contribution": {"gross_margin": 28, "score": 4},
+      "cashflow_contribution": {"payment_behavior": "偶尔逾期≤7天", "overdue_days_avg": 5, "score": 4},
+      "revenue_scale": {"annual_purchase": 150, "revenue_share": 7.5, "score": 3},
+      "strategic_value": {"industry_position": "区域龙头", "brand_influence": "中", "score": 4},
+      "cooperation_cost": {"communication_difficulty": "低", "complaint_frequency": "偶尔", "change_request_frequency": "中", "score": 4}
+    },
+    {
+      "customer_name": "新锐电子",
+      "profit_contribution": {"gross_margin": 20, "score": 3},
+      "cashflow_contribution": {"payment_behavior": "经常逾期≤15天", "overdue_days_avg": 12, "score": 3},
+      "revenue_scale": {"annual_purchase": 80, "revenue_share": 4, "score": 2},
+      "strategic_value": {"industry_position": "中等规模", "brand_influence": "中", "score": 3},
+      "cooperation_cost": {"communication_difficulty": "中", "complaint_frequency": "偶尔", "change_request_frequency": "中", "score": 3}
+    },
+    {
+      "customer_name": "恒达五金",
+      "profit_contribution": {"gross_margin": 8, "score": 1},
+      "cashflow_contribution": {"payment_behavior": "经常逾期>30天", "overdue_days_avg": 45, "score": 1},
+      "revenue_scale": {"annual_purchase": 30, "revenue_share": 1.5, "score": 1},
+      "strategic_value": {"industry_position": "小型企业", "brand_influence": "低", "score": 2},
+      "cooperation_cost": {"communication_difficulty": "高", "complaint_frequency": "频繁", "change_request_frequency": "高", "score": 1}
+    }
+  ]
+}
