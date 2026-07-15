@@ -1,0 +1,33 @@
+{
+  "data": {
+    "cash_balance": 150,
+    "monthly_expense": 80,
+    "accounts_receivable": 300,
+    "overdue_receivable": 50,
+    "inventory_value": 120,
+    "monthly_consumption": 60,
+    "total_assets": 1000,
+    "total_liabilities": 450,
+    "operating_cashflow": 60,
+    "net_profit": 50,
+    "annual_revenue": 2000,
+    "top1_customer_revenue": 400,
+    "gross_margin": 15
+  },
+  "company_name": "鼎盛印刷包装",
+  "last_month_data": {
+    "cash_balance": 170,
+    "monthly_expense": 80,
+    "accounts_receivable": 280,
+    "overdue_receivable": 42,
+    "inventory_value": 110,
+    "monthly_consumption": 60,
+    "total_assets": 1000,
+    "total_liabilities": 460,
+    "operating_cashflow": 55,
+    "net_profit": 48,
+    "annual_revenue": 2000,
+    "top1_customer_revenue": 440,
+    "gross_margin": 15.5
+  }
+}
